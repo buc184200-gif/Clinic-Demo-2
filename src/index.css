@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0B0B0B;
+  --color-brand-secondary: #121212;
+  --color-brand-warm: #F3EFE8;
+  --color-brand-surface: #171717;
+  --color-brand-text: #F5F1EA;
+  --color-brand-text-dark: #161616;
+  --color-brand-muted: #8E8A83;
+  --color-brand-accent: #C8A96B;
+  --color-brand-ivory: #E8DFD1;
+  --color-brand-border: rgba(255, 255, 255, 0.12);
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Cinzel", serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
